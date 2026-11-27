@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HMPS Pemikiran Politik Islam</title>
+<link rel="icon" type="image/png" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#0b5e3a;--primary-light:#1b8c5a;--accent:#39ff14;--black:#0a0a0a;--dark-gray:#1a1a1a;--white:#fff;--text-muted:#a0a0a0;--font-sans:'Inter',sans-serif;--font-serif:'Merriweather',serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--font-sans);background:var(--black);color:var(--white);line-height:1.6;overflow-x:hidden}
+a{text-decoration:none;color:inherit}img{display:block;max-width:100%;height:auto}ul{list-style:none}button{font:inherit;cursor:pointer}
+.container{width:min(1200px,90%);margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--primary-light);margin-bottom:10px;display:block}
+.section-title{font-family:var(--font-serif);font-size:clamp(28px,4vw,42px);font-weight:700;line-height:1.2;margin-bottom:20px}
+.section-title em{font-style:italic;color:var(--accent)}
+.section-description{font-size:16px;color:var(--text-muted);max-width:700px;margin-bottom:40px}
+.top-bar{background:var(--black);color:var(--text-muted);font-size:12px;padding:8px 0;border-bottom:1px solid #222}
+.top-bar .container{display:flex;justify-content:space-between;align-items:center}
+.top-bar a{margin-left:15px;transition:color .3s}.top-bar a:hover{color:var(--accent)}
+header.nav{position:sticky;top:0;width:100%;background:rgba(10,10,10,.95);backdrop-filter:blur(10px);border-bottom:2px solid var(--primary);z-index:1000}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;height:80px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:50px;height:50px;object-fit:contain}
+.brand-text{display:flex;flex-direction:column}
+.brand-text strong{font-family:var(--font-serif);font-size:18px}
+.brand-text span{font-size:10px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px}
+.nav-links{display:flex;gap:15px;align-items:center}
+.nav-links a{font-size:13px;font-weight:500;transition:color .3s}.nav-links a:hover{color:var(--primary-light)}
+.nav-links .btn-nav{padding:10px 20px;background:var(--primary);border-radius:4px;font-size:12px;font-weight:600;border:1px solid var(--primary-light)}
+.nav-links .btn-nav:hover{background:var(--primary-light);color:#fff}
+.menu-toggle{display:none;background:none;border:none;font-size:28px;color:var(--white)}
+.hero{position:relative;padding:160px 0;background:#0a0a0a url('hero.jpg') center/cover fixed;text-align:center}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(10,10,10,.95),rgba(11,94,58,.9) 50%,rgba(10,10,10,.95))}
+.hero .container{position:relative;z-index:2}
+.hero-text{max-width:900px;margin:0 auto}
+.hero h1{font-family:var(--font-serif);font-size:clamp(36px,5vw,56px);line-height:1.15;margin-bottom:25px;text-shadow:0 4px 10px rgba(0,0,0,.5)}
+.hero p{font-size:18px;color:#ddd;margin-bottom:40px;line-height:1.8}
+.btn{padding:14px 32px;font-size:14px;font-weight:600;border-radius:4px;transition:all .3s;display:inline-flex;align-items:center;justify-content:center}
+.btn-primary{background:var(--primary);border:1px solid var(--primary-light)}
+.btn-primary:hover{background:var(--primary-light);transform:translateY(-2px);box-shadow:0 8px 20px rgba(27,140,90,.4)}
+.btn-outline{border:2px solid var(--white)}.btn-outline:hover{background:var(--white);color:var(--black)}
+.quick-menu-wrapper{padding:40px 0;position:relative;z-index:10}
+.quick-menu{display:grid;grid-template-columns:repeat(7,1fr);gap:15px}
+.quick-item{background:var(--dark-gray);border:1px solid #333;padding:25px 10px;border-radius:8px;text-align:center;font-size:13px;font-weight:600;transition:all .3s;display:flex;flex-direction:column;align-items:center;gap:12px}
+.quick-item svg{width:20px;height:20px;color:var(--black);background:var(--primary-light);padding:10px;border-radius:50%;box-sizing:content-box;transition:all .3s}
+.quick-item:hover{background:var(--primary);border-color:var(--primary-light);transform:translateY(-5px);box-shadow:0 10px 20px rgba(11,94,58,.3)}
+.quick-item:hover svg{background:var(--white);transform:scale(1.1)}
+.section-padding{padding:80px 0}.bg-dark{background:var(--black)}.bg-gray{background:var(--dark-gray)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-image img{width:100%;height:450px;object-fit:cover;border-radius:8px;border:2px solid #333;background:#222}
+.about-text p{color:var(--text-muted);margin-bottom:20px;line-height:1.8}
+.visi-misi-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px}
+.visi-card,.misi-card{background:var(--black);border:1px solid #333;border-radius:8px;padding:35px;position:relative}
+.visi-card::before,.misi-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:4px;background:var(--accent);border-radius:8px 8px 0 0}
+.visi-card h3,.misi-card h3{font-family:var(--font-serif);font-size:24px;color:var(--accent);margin-bottom:20px}
+.visi-card p,.misi-card li{font-size:15px;color:var(--text-muted);line-height:1.8}
+.misi-card li{margin-bottom:12px;padding-left:20px;position:relative;line-height:1.6}
+.misi-card li::before{content:'•';color:var(--accent);position:absolute;left:0;font-size:20px;line-height:1}
+.kabinet-header{display:flex;flex-direction:column;align-items:center;margin-bottom:40px;text-align:center}
+.logo-kabinet{width:120px;height:120px;object-fit:contain;margin-bottom:20px;background:#222;border-radius:50%;border:3px solid var(--primary);padding:10px}
+.struk-tabs{display:flex;justify-content:center;gap:15px;margin-bottom:50px}
+.tab-btn{padding:12px 30px;background:transparent;border:2px solid #444;color:var(--text-muted);border-radius:50px;font-size:14px;font-weight:600;transition:all .3s}
+.tab-btn.active,.tab-btn:hover{border-color:var(--primary-light);color:var(--white);background:rgba(11,94,58,.2)}
+.struk-section{display:none;animation:fadeIn .5s ease}.struk-section.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.struk-subtitle{font-family:var(--font-serif);font-size:24px;color:var(--accent);margin:40px 0 25px;text-align:center;border-bottom:1px solid #333;padding-bottom:15px}
+.struk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}
+.struk-card{background:var(--dark-gray);border:1px solid #333;border-radius:8px;overflow:hidden;text-align:center;transition:transform .3s,border-color .3s}
+.struk-card:hover{transform:translateY(-5px);border-color:var(--primary-light)}
+.struk-photo{width:100%;height:320px;background:#222;object-fit:cover;object-position:top;border-bottom:3px solid var(--primary)}
+.struk-info{padding:20px 15px}
+.struk-info h4{font-size:16px;margin-bottom:5px}
+.struk-info p{font-size:12px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.news-card{background:var(--dark-gray);border-radius:8px;overflow:hidden;border:1px solid #333;transition:transform .3s;display:flex;flex-direction:column;position:relative}
+.news-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:4px;background:var(--primary-light);z-index:10}
+.news-card:hover{transform:translateY(-5px);box-shadow:0 10px 25px rgba(0,0,0,.5);border-color:var(--primary)}
+.news-image{height:220px;overflow:hidden;background:#000}
+.news-image img{width:100%;height:100%;object-fit:cover;opacity:.9;transition:all .5s}
+.news-card:hover .news-image img{transform:scale(1.05);opacity:1}
+.news-content{padding:25px;flex:1;display:flex;flex-direction:column}
+.news-date{font-size:12px;color:var(--accent);font-weight:600;margin-bottom:10px;display:block}
+.news-content h3{font-family:var(--font-serif);font-size:20px;margin-bottom:15px;line-height:1.4;flex:1}
+.news-content p{font-size:13px;color:var(--text-muted);margin-bottom:10px}
+.link-arrow{font-size:13px;font-weight:600;color:var(--primary-light);margin-top:15px;transition:color .3s}.link-arrow:hover{color:var(--white)}
+.empty{color:var(--text-muted);grid-column:1/-1;text-align:center}
+footer{background:#050505;padding:60px 0 30px;border-top:4px solid var(--primary)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:60px;margin-bottom:60px}
+.footer-brand p{color:var(--text-muted);font-size:14px;margin-top:20px;max-width:350px}
+.footer-links h4{font-size:18px;margin-bottom:20px}
+.footer-links a{display:block;color:var(--text-muted);font-size:14px;margin-bottom:12px;transition:color .3s}.footer-links a:hover{color:var(--primary-light)}
+.footer-bottom{border-top:1px solid #222;padding-top:30px;font-size:13px;color:#666}
+.reveal{opacity:0;transform:translateY(30px);transition:all .8s ease}.reveal.active{opacity:1;transform:none}
+@media(max-width:1024px){.struk-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){.quick-menu{grid-template-columns:repeat(4,1fr)}.about-grid,.visi-misi-grid,.news-grid,.footer-grid{grid-template-columns:1fr}.footer-grid{gap:40px}}
+@media(max-width:768px){.struk-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){
+.top-bar{display:none}
+.nav-links{position:absolute;top:80px;left:0;width:100%;background:var(--dark-gray);flex-direction:column;padding:20px;border-bottom:1px solid #333;display:none}
+.nav-links.active{display:flex}.menu-toggle{display:block}
+.hero{padding:100px 0;background-attachment:scroll}.hero h1{font-size:30px}
+.quick-menu{grid-template-columns:repeat(2,1fr);gap:10px}.quick-item{padding:15px 10px;font-size:11px}
+.section-padding{padding:50px 0}.struk-photo{height:260px}
+}
+@media(max-width:480px){.struk-grid{grid-template-columns:1fr}.struk-tabs{flex-direction:column}.struk-photo{height:380px}}
+</style>
+</head>
+<body>
+
+<div class="top-bar"><div class="container">
+  <span>Selamat Datang di Website Resmi HMPS Pemikiran Politik Islam UIN Raden Intan Lampung</span>
+  <div><a href="https://www.instagram.com/hmpspolitikislam_uinril" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@hmps.ppi.uinril" target="_blank" rel="noopener">TikTok</a></div>
+</div></div>
+
+<header class="nav"><div class="container nav-inner">
+  <a href="#home" class="brand"><img src="logo.png" alt="Logo HMPS Pemikiran Politik Islam">
+    <div class="brand-text"><strong>HMPS Pemikiran Politik Islam</strong><span>UIN Raden Intan Lampung</span></div></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+  <nav class="nav-links" id="navLinks">
+    <a href="#about">Tentang</a><a href="#visi-misi">Visi &amp; Misi</a><a href="#struktural">Struktural</a>
+    <a href="#publikasi">Publikasi</a><a href="#berita">Berita</a><a href="#dokumentasi">Dokumentasi</a>
+    <a href="#contact" class="btn-nav">Hubungi Kami</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="container"><div class="hero-text reveal">
+  <span class="eyebrow" style="color:var(--accent)">KABINET INSAN CITA 2026</span>
+  <h1>Selamat Datang di Website <br>Himpunan Mahasiswa Program Studi Pemikiran Politik Islam</h1>
+  <p>Ruang dialektika, kajian pemikiran politik Islam, dan perjuangan mahasiswa Pemikiran Politik Islam UIN Raden Intan Lampung dalam membaca dinamika zaman.</p>
+  <div style="display:flex;gap:15px;justify-content:center;flex-wrap:wrap">
+    <a href="#about" class="btn btn-primary">Kenali Kami</a><a href="#contact" class="btn btn-outline">Hubungi Kami</a>
+  </div>
+</div></div></section>
+
+<div class="quick-menu-wrapper"><div class="container"><div class="quick-menu reveal" id="quickMenu"></div></div></div>
+
+<section class="section-padding bg-dark" id="about"><div class="container about-grid">
+  <div class="about-image reveal"><img src="tentang.jpg" alt="Kegiatan HMPS PPI" loading="lazy"></div>
+  <div class="about-text reveal">
+    <span class="eyebrow">Tentang Kami</span>
+    <h2 class="section-title">Menghimpun <em>Gagasan,</em><br>Menyalakan Perjuangan.</h2>
+    <p>Himpunan Mahasiswa Program Studi Pemikiran Politik Islam adalah organisasi kemahasiswaan yang menjadi wadah pengembangan intelektual, ruang dialektika, serta gerakan mahasiswa dalam mengkaji pemikiran politik Islam dan realitas sosial-politik kontemporer.</p>
+    <p>Kami percaya bahwa mahasiswa bukan sekadar penonton perubahan. Mahasiswa adalah bagian dari kekuatan yang membaca, mengkritik, dan mengupayakan masa depan.</p>
+  </div>
+</div></section>
+
+<section class="section-padding bg-gray" id="visi-misi"><div class="container">
+  <div class="reveal" style="text-align:center">
+    <span class="eyebrow">Arah Gerak</span>
+    <h2 class="section-title">Visi &amp; <em>Misi</em></h2>
+    <p class="section-description" style="margin:0 auto 40px">Landasan dan tujuan yang menjadi pedoman pergerakan HMPS Pemikiran Politik Islam.</p>
+  </div>
+  <div class="visi-misi-grid reveal">
+    <div class="visi-card"><h3>Visi</h3>
+      <p>Terwujudnya HMPS PPI sebagai wadah yang progresif, inklusif, solid, dan inovatif dalam membentuk mahasiswa yang berkapasitas intelektual, berintegritas, serta memiliki semangat juang kolektif sebagai calon pemimpin masa depan.</p></div>
+    <div class="misi-card"><h3>Misi</h3><ul>
+      <li>Mewujudkan HMPS PPI sebagai wadah yang inklusif bagi seluruh mahasiswa untuk bertumbuh dan berproses.</li>
+      <li>Menumbuhkan iklim diskursus dan kajian kritis guna meningkatkan kapasitas keilmuan serta daya saing akademis.</li>
+      <li>Memanifestasikan rasa kepedulian, kekeluargaan, dan solidaritas antarmahasiswa.</li>
+      <li>Mengaktualisasikan semangat perjuangan melalui advokasi yang responsif serta proyeksi program studi demi mewujudkan lingkungan akademis yang unggul dan berkelanjutan.</li>
+      <li>Mengintegrasikan teknologi dan inovasi sebagai katalis perubahan dalam tata kelola himpunan.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="section-padding bg-dark" id="struktural"><div class="container">
+  <div class="kabinet-header reveal">
+    <img src="logo-kabinet.png" alt="Logo Kabinet Insan Cita" class="logo-kabinet">
+    <div>
+      <span class="eyebrow">Struktur Organisasi</span>
+      <h2 class="section-title" style="margin-bottom:10px">Kabinet <em>Insan Cita 2026</em></h2>
+      <p class="section-description" style="margin:0 auto">Kenali orang-orang di balik gerakan HMPS Pemikiran Politik Islam.</p>
+    </div>
+  </div>
+  <div class="struk-tabs reveal">
+    <button class="tab-btn active" data-tab="inti">Pengurus Inti</button>
+    <button class="tab-btn" data-tab="bidang">Bidang &amp; Departemen</button>
+  </div>
+  <div id="tab-inti" class="struk-section active"><div class="struk-grid" id="gridInti"></div></div>
+  <div id="tab-bidang" class="struk-section"></div>
+</div></section>
+
+<section class="section-padding bg-gray" id="publikasi"><div class="container"><div class="news-grid reveal" id="publikasi-grid"></div></div></section>
+
+<section class="section-padding bg-dark" id="berita"><div class="container">
+  <div class="reveal"><span class="eyebrow">Kabar Terbaru</span>
+    <h2 class="section-title">Berita <em>Organisasi</em></h2>
+    <p class="section-description">Informasi terkini seputar kegiatan dan pergerakan HMPS Pemikiran Politik Islam.</p></div>
+  <div class="news-grid reveal" id="berita-grid"></div>
+</div></section>
+
+<section class="section-padding bg-gray" id="dokumentasi"><div class="container"><div class="news-grid reveal" id="dokumentasi-grid"></div></div></section>
+</main>
+
+<footer id="contact"><div class="container">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="brand"><img src="logo.png" alt="Logo">
+        <div class="brand-text"><strong>HMPS Pemikiran Politik Islam</strong><span>UIN Raden Intan Lampung</span></div></div>
+      <p>Merawat nalar, menggerakkan perubahan. Wadah intelektual dan perjuangan mahasiswa Pemikiran Politik Islam.</p>
+    </div>
+    <div class="footer-links"><h4>Navigasi</h4>
+      <a href="#home">Beranda</a><a href="#about">Tentang</a><a href="#visi-misi">Visi &amp; Misi</a><a href="#struktural">Struktural</a><a href="#publikasi">Publikasi</a><a href="#berita">Berita</a><a href="#dokumentasi">Dokumentasi</a></div>
+    <div class="footer-links"><h4>Kontak</h4>
+      <a href="https://wa.me/6283181695062" target="_blank" rel="noopener">0831-8169-5062</a>
+      <a href="mailto:hmpsppi5@gmail.com">hmpsppi5@gmail.com</a>
+      <a href="https://www.instagram.com/hmpspolitikislam_uinril" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+  <div class="footer-bottom">&copy; 2026 HMPS Pemikiran Politik Islam. All rights reserved.</div>
+</div></footer>
+
+<script>
+const PH='https://placehold.co/400x500/1a1a1a/39ff14?text=Foto';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+// ===== DATA STRUKTURAL (foto: nama file di folder yang sama; null = placeholder) =====
+const INTI=[
+ ['Ahmad Satria Wijaya','Ketua Umum','ketua-umum.jpeg'],
+ ['Muhammad Rafif Jumran','Wakil Ketua Umum',null],
+ ['M. Andrian Galang Pratama','Sekretaris Umum',null],
+ ['Hellint Cleo Phattra','Bendahara Umum','bendahara-umum.jpeg'],
+ ['Sri Multi Utami','Wakil Sekretaris Umum',null],
+ ['Sendy Wulan Angraeni','Wakil Bendahara Umum',null]
+];
+const BIDANG=[
+ ['Bidang Kaderisasi',[['Ersan Junanda','ketua-bidang-kaderisasi.jpeg'],['Ahmad Sauqy Fariz'],['Putri Ayu Nur A.'],['Sofyan Ali']]],
+ ['Advokasi & Gerakan Politik',[['Ary Zainal Alfiando'],['Ronaldo Pandjaitan'],['M Fadholi Rohid'],['Budi Setiawan']]],
+ ['Humas & Infokom',[['Rifki Ali Sodikhin','ketua-bidang-humas_infokom.jpeg'],['Fuad Fahruddin'],['Dhini Alfiyani'],['Apricha Tria M.S']]],
+ ['Minat & Bakat',[['Puji Astuti'],['Chintya Rahayu'],['Dewi Nuraini'],['Indah Ayu Lestari']]],
+ ['Sosial & Masyarakat',[['Tsalasa Hasani S.'],['Amar Ghani'],['R. M. Pamungkas'],['Olivia Karvil E.']]]
+];
+const ROLES=['Ketua Bidang','Sekretaris Bidang','Staf Bidang','Staf Bidang'];
+const card=(n,r,p)=>`<div class="struk-card"><img src="${p||PH}" alt="${esc(n)}" class="struk-photo" loading="lazy" onerror="this.onerror=null;this.src='${PH}'"><div class="struk-info"><h4>${esc(n)}</h4><p>${esc(r)}</p></div></div>`;
+document.getElementById('gridInti').innerHTML=INTI.map(([n,r,p])=>card(n,r,p)).join('');
+document.getElementById('tab-bidang').innerHTML=BIDANG.map(([t,m])=>`<h3 class="struk-subtitle">${esc(t)}</h3><div class="struk-grid">${m.map(([n,p],i)=>card(n,ROLES[i],p)).join('')}</div>`).join('');
+
+// ===== QUICK MENU =====
+const I={
+ t:'<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
+ u:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+ b:'<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>',
+ p:'<path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>',
+ n:'<path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/>',
+ i:'<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>',
+ c:'<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>'
+};
+document.getElementById('quickMenu').innerHTML=[
+ ['#visi-misi','t','Visi & Misi'],['#struktural','u','Struktural'],['#publikasi','b','Kajian'],['#publikasi','p','Opini'],
+ ['#berita','n','Berita'],['#dokumentasi','i','Dokumentasi'],['#contact','c','Kontak']
+].map(([h,k,l])=>`<a href="${h}" class="quick-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>${l}</a>`).join('');
+
+// ===== MENU MOBILE =====
+const menuToggle=document.getElementById('menuToggle'),navLinks=document.getElementById('navLinks');
+menuToggle.onclick=()=>{navLinks.classList.toggle('active');menuToggle.textContent=navLinks.classList.contains('active')?'✕':'☰'};
+navLinks.querySelectorAll('a').forEach(a=>a.onclick=()=>{navLinks.classList.remove('active');menuToggle.textContent='☰'});
+
+// ===== TAB =====
+document.querySelectorAll('.tab-btn').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tab-btn,.struk-section').forEach(e=>e.classList.remove('active'));
+  b.classList.add('active');document.getElementById('tab-'+b.dataset.tab).classList.add('active');
+});
+
+// ===== REVEAL =====
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('active');io.unobserve(e.target)}}),{threshold:.05});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// ===== CMS (Decap) =====
+const fmt=d=>new Date(d).toLocaleDateString('id-ID',{year:'numeric',month:'long',day:'numeric'});
+const byDate=(a,b)=>new Date(b.date)-new Date(a.date);
+const newsCard=i=>`<div class="news-card"><div class="news-image"><img src="${esc(i.thumbnail)}" alt="${esc(i.title)}" loading="lazy"></div><div class="news-content"><span class="news-date">${fmt(i.date)} | ${esc(i.category)}</span><h3>${esc(i.title)}</h3><p>${esc(i.description)}</p><a href="mailto:hmpsppi5@gmail.com" class="link-arrow">Baca Selengkapnya &rarr;</a></div></div>`;
+const docCard=i=>`<div class="news-card"><div class="news-image"><img src="${esc(i.image)}" alt="${esc(i.title)}" loading="lazy"></div><div class="news-content"><h3>${esc(i.title)}</h3><p>${esc(i.description||'')}</p></div></div>`;
+function fill(id,list,render,msg){
+  const el=document.getElementById(id);
+  el.innerHTML=list.length?list.sort(byDate).map(render).join(''):`<p class="empty">${msg}</p>`;
+}
+async function loadCMS(){
+  let pub=[],doc=[];
+  try{const r=await fetch('/content/publikasi/index.json');if(r.ok)pub=await r.json()}catch(e){}
+  try{const r=await fetch('/content/dokumentasi/index.json');if(r.ok)doc=await r.json()}catch(e){}
+  fill('publikasi-grid',pub.filter(i=>i.category==='Kajian Strategis'||i.category==='Opini & Artikel'),newsCard,'Belum ada publikasi.');
+  fill('berita-grid',pub.filter(i=>i.category==='Berita'),newsCard,'Belum ada berita.');
+  fill('dokumentasi-grid',doc,docCard,'Belum ada dokumentasi.');
+}
+loadCMS();
+</script>
+</body>
+</html>
