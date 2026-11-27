@@ -1,7 +1,7 @@
 # GANTI "USERNAME/NAMA-REPO" dengan repository GitHub kamu, contoh: ppihmps5/website-hmps
 backend:
   name: github
-  repo: USERNAME/NAMA-REPO
+  repo: ppihmps5-uinril/website-hmps-ppi-uinril
   branch: main
 
 locale: "id"
